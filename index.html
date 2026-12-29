@@ -1,0 +1,884 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Server Dinorick25 — Wrapped 2026</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main>
+<audio id="estatisticas-music" preload="auto">
+    <source src="../músicas/semitrópico-suburbano.mp4" type="audio/mp4">
+</audio>
+        <!-- ABERTURA -->
+        <section class="slide active" id="intro">
+
+            <p class="eyebrow">PEDRO FUT APRESENTA</p>
+
+            <h1>
+                O teu ano<br>
+                no Discord.
+            </h1>
+
+            <p class="subtitle">
+                359 dias. Centenas de milhares de mensagens.
+            </p>
+
+            <button onclick="nextSlide()">
+                COMEÇAR →
+            </button>
+
+            <p class="year">2026 EDITION</p>
+
+        </section>
+
+
+        <!-- TOTAL DE MENSAGENS -->
+        <section class="slide" id="total">
+
+            <p class="eyebrow">VAMOS COMEÇAR...</p>
+
+            <h2>Este ano foram enviadas</h2>
+
+            <div class="number" id="counter">0</div>
+
+            <p class="subtitle">
+                mensagens no servidor.
+            </p>
+
+            <button onclick="nextSlide()">
+                CONTINUAR →
+            </button>
+
+        </section>
+
+        <!-- CANAL MAIS ATIVO -->
+        <section class="slide" id="top-channel">
+
+            <p class="eyebrow">O REI DO SERVIDOR</p>
+
+            <h2>Um canal dominou as conversas.</h2>
+
+            <div class="channel-card">
+                <p class="channel-hash">#</p>
+                <h1>chat-principal</h1>
+            </div>
+
+            <div class="number" id="channel-counter">0</div>
+
+            <p class="subtitle">
+                mensagens enviadas neste canal.
+            </p>
+
+            <button onclick="nextSlide()">
+                CONTINUAR →
+            </button>
+
+        </section>
+
+        <!-- CANAL MENOS ATIVO -->
+        <section class="slide" id="ghost-channel">
+
+            <p class="eyebrow">O CANAL MAIS ESQUECIDO...</p>
+
+            <h2>Alguém ainda se lembra deste canal?</h2>
+
+            <div class="ghost-card">
+                <p class="channel-hash">#</p>
+                <h1>regras</h1>
+            </div>
+
+            <div class="ghost-number" id="ghost-counter">0</div>
+
+            <p class="subtitle">
+                mensagem. Sim, leste bem. Uma.
+            </p>
+
+            <p class="ghost-label">O CANAL FANTASMA DE 2026 👻</p>
+
+            <button onclick="nextSlide()">
+                CONTINUAR →
+            </button>
+
+        </section>
+<!-- 3.º LUGAR -->
+<section class="slide" id="third-place">
+    <p class="eyebrow">O PÓDIO COMEÇA AQUI...</p>
+
+    <h2>Em 3.º...</h2>
+
+    <div class="podium-card bronze">
+        <p class="podium-medal">🥉</p>
+        <h1>Pedro Fut</h1>
+        <p class="podium-role">ADM</p>
+    </div>
+
+    <div class="number bronze-number" id="third-counter">0</div>
+    <p class="subtitle">mensagens enviadas em 2026.</p>
+
+    <button onclick="nextSlide()">CONTINUAR →</button>
+</section><!-- 2.º LUGAR -->
+<section class="slide" id="second-place">
+    <p class="eyebrow">ESTAMOS QUASE NO TOPO...</p>
+
+    <h2>Em 2.º...</h2>
+
+    <div class="podium-card silver">
+        <p class="podium-medal">🥈</p>
+        <h1>Rony</h1>
+        <p class="podium-role">RUBI</p>
+    </div>
+
+    <div class="number silver-number" id="second-counter">0</div>
+    <p class="subtitle">mensagens enviadas em 2026.</p>
+
+    <button onclick="nextSlide()">CONTINUAR →</button>
+</section><!-- 1.º LUGAR -->
+<section class="slide" id="first-place"><div class="gold-glow"></div>
+    <p class="eyebrow">O MOMENTO QUE TODOS ESPERAVAM...</p>
+
+    <h2>E o mais ativo de 2026 é...</h2>
+
+    <div class="podium-card gold">
+        <p class="podium-medal">🥇</p>
+        <h1>Dinorick25</h1>
+        <p class="podium-role">PRESIDENTE</p>
+    </div>
+
+    <div class="number gold-number" id="first-counter">0</div>
+    <p class="subtitle">mensagens enviadas em 2026.</p>
+
+    <button onclick="nextSlide()">CONTINUAR →</button>
+</section><!-- OS DESAPARECIDOS -->
+<section class="slide" id="missing-people">
+    <p class="eyebrow">RELATÓRIO DE DESAPARECIMENTOS</p>
+
+    <h2>Escolhemos 5 pessoas que foram dadas como desaparecidas no servidor.</h2>
+
+    <div class="missing-list">
+        <div class="missing-person">
+            <span>👻</span>
+            <strong>@67</strong>
+            <span>BRONZE</span>
+        </div>
+
+        <div class="missing-person">
+            <span>👻</span>
+            <strong>Crispim (@rodriytv40) 🤍🔥</strong>
+            <span>DIAMANTE</span>
+        </div>
+
+        <div class="missing-person">
+            <span>👻</span>
+            <strong>@joao_bonsdias99</strong>
+            <span>BRONZE</span>
+        </div>
+
+        <div class="missing-person">
+            <span>👻</span>
+            <strong>@Salvador_SLB</strong>
+            <span>PRATA</span>
+        </div>
+
+        <div class="missing-person">
+            <span>👻</span>
+            <strong>@lourenco0094</strong>
+            <span>OURO</span>
+        </div>
+    </div>
+
+    <p class="ghost-label">5 PESSOAS · 0 MENSAGENS CADA</p>
+
+    <button onclick="nextSlide()">CONTINUAR →</button>
+</section><!-- MÊS MAIS ATIVO -->
+<section class="slide" id="top-month">
+    <p class="eyebrow">O SERVIDOR NÃO TEVE DESCANSO...</p>
+
+    <h2>O mês mais ativo de 2026 foi...</h2>
+
+    <div class="channel-card">
+        <p class="channel-hash">☀</p>
+        <h1>AGOSTO</h1>
+    </div>
+
+    <div class="number" id="month-counter">0</div>
+    <p class="subtitle">mensagens enviadas durante o mês.</p>
+
+    <button onclick="nextSlide()">CONTINUAR →</button>
+</section><!-- MÊS MENOS ATIVO -->
+<section class="slide" id="bottom-month">
+    <p class="eyebrow">O SERVIDOR PRECISAVA DE DESCANSAR...</p>
+
+    <h2>O mês menos ativo foi...</h2>
+
+    <div class="ghost-card">
+        <p class="channel-hash">❄</p>
+        <h1>DEZEMBRO</h1>
+    </div>
+
+    <div class="ghost-number" id="bottom-month-counter">0</div>
+    <p class="subtitle">mensagens enviadas até 26 de dezembro.</p>
+
+    <button onclick="nextSlide()">CONTINUAR →</button>
+</section><!-- ATIVIDADE AO LONGO DO ANO -->
+<section class="slide" id="year-chart">
+    <p class="eyebrow">12 MESES DE CONVERSAS</p>
+
+    <h2>A atividade do servidor ao longo de 2026.</h2>
+
+    <div class="chart-container">
+        <canvas id="activity-chart"></canvas>
+    </div>
+
+    <p class="subtitle">Cada barra representa um mês.</p>
+
+   <button onclick="nextSlide()">CONTINUAR →</button>
+
+</section>
+
+<!-- MEMES DO ANO -->
+<section class="slide" id="meme-year">
+    <p class="eyebrow">SERVER DINORICK25 AWARDS 2026</p>
+
+    <h2>OS MEMES DO ANO</h2>
+
+    <div class="meme-gallery">
+        <div class="meme-item">
+            <img src="jaime nobre finish.jpg" alt="Jaime Nobre">
+            <h3>JAIME NOBRE</h3>
+        </div>
+
+        <div class="meme-item">
+            <img src="family fat.png" alt="Family Fat">
+            <h3>FAMILY FAT</h3>
+        </div>
+    </div>
+
+    <p class="subtitle">
+        Os melhores memes da história ✌️🥹
+    </p>
+
+    <button onclick="nextSlide()">CONTINUAR →</button>
+</section>
+
+<!-- FRASES DE JANEIRO A ABRIL -->
+<section class="slide" id="quotes-1">
+    <p class="eyebrow">12 MESES · 12 PÉROLAS</p>
+
+    <h2>Pedi ao ChatGPT para escolher as melhores frases de cada mês. As escolhidas foram:</h2>
+
+    <div class="quotes-grid">
+
+        <div class="quote-card">
+            <p class="quote-month">JANEIRO</p>
+            <h3>"Vou chamar a Júlia para jogar 🥵"</h3>
+            <p class="quote-info">26/01/2026 · Dinorick25</p>
+            <p class="quote-context">O presidente usou um emoji extremamente suspeito 🥵</p>
+        </div>
+
+        <div class="quote-card">
+            <p class="quote-month">FEVEREIRO</p>
+            <h3>"Então quero 78864567674899674985347999 chocolates"</h3>
+            <p class="quote-info">20/02/2026 · Henrique</p>
+            <p class="quote-context">Henrique a tentar mostrar que não é pobre. A Elisabete Ferreira NÃO te vai comprar essa quantidade de chocolates.</p>
+        </div>
+
+        <div class="quote-card">
+            <p class="quote-month">MARÇO</p>
+            <h3>"Porque este servidor existe?"</h3>
+            <p class="quote-info">01/03/2026 · Jonadab</p>
+            <p class="quote-context">Uma pergunta existencial no meio de uma conversa que falava do tempo de merda em março.</p>
+        </div>
+
+        <div class="quote-card">
+            <p class="quote-month">ABRIL</p>
+            <h3>"Amanhã faz 600 dias que estou no server"</h3>
+            <p class="quote-info">06/04/2026 · jsfg.o.a.t</p>
+            <p class="quote-context">A celebração de quase dois anos de presença no servidor (ninguém liga 🤗🤗🤗)</p>
+        </div>
+
+    </div>
+
+    <button onclick="nextSlide()">CONTINUAR →</button>
+</section>
+<!-- FRASES DE MAIO A AGOSTO -->
+<section class="slide" id="quotes-2">
+    <p class="eyebrow">FRASES DO ANO · PARTE 2</p>
+    <h2>Maio a agosto.</h2>
+
+    <div class="quotes-grid">
+
+        <div class="quote-card">
+            <p class="quote-month">MAIO</p>
+            <h3>"Bro isso é bué real, como conseguiste esse vídeo que eu gravei quando eu estava nessa floresta?"</h3>
+            <p class="quote-info">22/05/2026 · Chico</p>
+            <p class="quote-context">Chico a tentar não ser IA. Tu não és o Brr Brr Patapim 😱😱😱 (eu é que sou)</p>
+        </div>
+
+        <div class="quote-card">
+            <p class="quote-month">JUNHO</p>
+            <h3>"O Casa Pia foi tetra campeão da Champions em 2067"</h3>
+            <p class="quote-info">11/06/2026 · Dinorick25</p>
+            <p class="quote-context">É verdade. O ADM teve no estádio nesse dia histórico!</p>
+        </div>
+
+        <div class="quote-card">
+            <p class="quote-month">JULHO</p>
+            <h3>"COME ON 3 PIGEONS"</h3>
+            <p class="quote-info">18/07/2026 · pedrofut_</p>
+            <p class="quote-context">A Inglaterra devia ter pombos em vez de leões como mascotes. COME ON 3 PIGEONS 🐦‍⬛🐦‍⬛🐦‍⬛</p>
+        </div>
+
+        <div class="quote-card">
+            <p class="quote-month">AGOSTO</p>
+            <h3>"Vai pro caralho air fryer da porra-"</h3>
+            <p class="quote-info">26/08/2026 · DiogoTugaPT</p>
+            <p class="quote-context">Sim, este foi o dia em que aparecia "várias pessoas digitando..." às 02:44 da manhã, tudo isso por causa de uma brincadeira de pais e filhos. W contexto ✌️🥹</p>
+        </div>
+
+    </div>
+
+    <button onclick="nextSlide()">CONTINUAR →</button>
+</section><!-- FRASES DE SETEMBRO A DEZEMBRO -->
+<section class="slide" id="quotes-3">
+    <p class="eyebrow">FRASES DO ANO · PARTE 3</p>
+    <h2>Setembro a dezembro.</h2>
+
+    <div class="quotes-grid">
+
+        <div class="quote-card">
+            <p class="quote-month">SETEMBRO</p>
+            <h3>"Plot twist: é o pai do Tony a escrever"</h3>
+            <p class="quote-info">DiogoTugaPT</p>
+            <p class="quote-context">Poucos estiveram na call onde o Tony levou uma bronca do José Freirinhas. Porcos de merda são a Family Fat 🤗🤗🤗</p>
+        </div>
+
+        <div class="quote-card">
+            <p class="quote-month">OUTUBRO</p>
+            <h3>"ESQUECI O EMAIL DA MINHA CONTA DE MINECRAFT"</h3>
+            <p class="quote-info">tonybugs_ofc1</p>
+            <p class="quote-context">Já me aconteceu. Relatable as fuck</p>
+        </div>
+
+        <div class="quote-card">
+            <p class="quote-month">NOVEMBRO</p>
+            <h3>"COMO não conheces o presidente da malhada?"</h3>
+            <p class="quote-info">pedrofut_</p>
+            <p class="quote-context">O presidente da Malhada é o GOAT ✌️🥹 Nuno Santos goon 🤗🤗🤗</p>
+        </div>
+
+        <div class="quote-card">
+            <p class="quote-month">DEZEMBRO</p>
+            <h3>"NOVENTA MAIS SEIS É IGUAL A CEM 🥵"</h3>
+            <p class="quote-info">m4xi_goat</p>
+            <p class="quote-context">É verdade! A Georgina Torrado diz que dá 96 mas é mentira dela q</p>
+        </div>
+
+    </div>
+
+    <button onclick="nextSlide()">CONTINUAR →</button>
+</section>
+<!-- INTRODUÇÃO ÀS CALLS -->
+<section class="slide" id="calls-intro">
+
+    <p class="eyebrow">2026 · MOMENTOS EM CALL</p>
+
+    <h2>Este ano houve imensas calls.</h2>
+
+    <p class="subtitle">
+        E nunca faltaram coisas para fazer...
+    </p>
+
+ <audio id="calls-intro-video" controls>
+    <source src="../músicas/smells-like-teen-spirit-convertido.mp4" type="audio/mp4">
+    O teu navegador não suporta áudio.
+</audio>
+    <button onclick="nextSlide()">CONTINUAR →</button>
+
+</section><!-- KAHOOT -->
+<section class="slide" id="calls-kahoot">
+
+    <p class="eyebrow">MOMENTOS EM CALL · KAHOOT</p>
+
+    <h2>KAHOOT!</h2>
+
+    <p class="subtitle">
+        Conhecimento, competição e respostas dadas à velocidade da luz.
+    </p>
+
+    <div class="game-image">
+        <img src="../imagens/kahoot.png"
+             alt="Screenshot de uma partida de Kahoot">
+    </div>
+<audio id="kahoot-video" controls>
+    <source src="../músicas/r-u-mine.mp4" type="audio/mp4">
+    O teu navegador não suporta áudio.
+</audio>
+
+<button onclick="nextSlide()">CONTINUAR →</button>
+
+</section><!-- FORTNITE -->
+<section class="slide" id="calls-fortnite">
+
+    <p class="eyebrow">MOMENTOS EM CALL · FORTNITE</p>
+
+    <h2>FORTNITE</h2>
+
+    <p class="subtitle">
+        Construções, batalhas e momentos absolutamente caóticos (incluindo a banana com fimose).
+    </p>
+
+    <div class="game-image">
+        <img src="../imagens/fortnite.png"
+             alt="Screenshot de Fortnite">
+    </div>
+
+   <audio id="fortnite-video" controls>
+    <source src="../músicas/still-take-you-home.mp4" type="audio/mp4">
+    O teu navegador não suporta áudio.
+</audio>
+
+    <button onclick="nextSlide()">CONTINUAR →</button>
+
+</section><!-- GARTIC -->
+<section class="slide" id="calls-gartic">
+
+    <p class="eyebrow">MOMENTOS EM CALL · GARTIC</p>
+
+    <h2>GARTIC PHONE</h2>
+
+    <p class="subtitle">
+        Desenhos duvidosos e intrepretações ainda piores. (por favor parem de desenhar suásticas 😭)
+    </p>
+
+    <div class="game-image">
+        <img src="../imagens/gartic.png"
+             alt="Screenshot de uma partida de Gartic Phone">
+    </div>
+
+    <audio id="gartic-video" controls>
+    <source src="../músicas/good-4-u.mp4" type="audio/mp4">
+    O teu navegador não suporta áudio.
+</audio>
+    <button onclick="nextSlide()">CONTINUAR →</button>
+
+</section><!-- TROTES TELEFÓNICOS -->
+<section class="slide" id="calls-trotes">
+
+    <p class="eyebrow">MOMENTOS EM CALL · TROTES</p>
+
+    <h2>TROTES TELEFÓNICOS</h2>
+
+    <p class="subtitle">
+        Algumas chamadas que provavelmente nunca deviam ter acontecido... (incluindo esta que estás a ouvir 😭)
+    </p>
+
+    <div class="game-image">
+        <img src="../imagens/call.png"
+             alt="Momentos de chamadas telefónicas">
+    </div>
+
+    <audio id="trotes-audio" controls>
+        <source src="../músicas/trotes.mp3" type="audio/mpeg">
+        O teu navegador não suporta áudio.
+    </audio>
+
+    <button onclick="nextSlide()">CONTINUAR →</button>
+
+</section>
+<!-- PERSONALIDADES -->
+<section class="slide" id="personalidades">
+
+    <p class="eyebrow">DINORICK25 · QUESTIONÁRIO 2026</p>
+
+    <h2>QUE PERSONALIDADE DOMINA O SERVIDOR?</h2>
+
+    <p class="subtitle">
+        Lancei um questionário com três perguntas
+        e estes foram os resultados:
+    </p>
+
+    <button onclick="nextSlide()">CONTINUAR →</button>
+
+</section>
+<!-- PERSONALIDADES · PERGUNTA 1 -->
+<section class="slide" id="personalidade-1">
+
+    <p class="eyebrow">QUESTIONÁRIO · PERGUNTA 1/3</p>
+
+    <h2>QUEM ERA O MAIS PROVÁVEL DE SE PERDER NUMA FLORESTA MESMO COM GPS?</h2>
+
+    <div class="ranking">
+        <p>🥇 <strong>Tony</strong> — 4 votos</p>
+        <p>🥈 <strong>Niki</strong> — 3 votos</p>
+        <p>🥉 <strong>Rony</strong> — 2 votos</p>
+    </div>
+
+<audio id="personalidades-music" preload="auto">
+    <source src="../músicas/another-one-bites-the-dust.mp4" type="audio/mp4">
+</audio>
+
+<audio id="personalidade-final-music" preload="auto">
+    <source src="../músicas/we-are-the-champions.mp4" type="audio/mp4">
+</audio>
+    <button onclick="nextSlide()">CONTINUAR →</button>
+
+</section>
+
+<!-- PERSONALIDADES · PERGUNTA 2 -->
+<section class="slide" id="personalidade-2">
+
+    <p class="eyebrow">QUESTIONÁRIO · PERGUNTA 2/3</p>
+
+    <h2>QUEM COMEÇARIA UMA DISCUSSÃO E DEPOIS PERGUNTARIA PORQUE É QUE TODA A GENTE ESTÁ CHATEADA?</h2>
+
+    <div class="ranking">
+        <p>🥇 <strong>Tony</strong> — 5 votos</p>
+        <p>🥈 <strong>Rony</strong> — 2 votos</p>
+        <p>🥉 <strong>Niki</strong> — 1 voto</p>
+    </div>
+
+    <button onclick="nextSlide()">CONTINUAR →</button>
+
+</section>
+<!-- PERSONALIDADES · PERGUNTA 3 -->
+<section class="slide" id="personalidade-3">
+
+    <p class="eyebrow">QUESTIONÁRIO · PERGUNTA 3/3</p>
+
+    <h2>QUEM É A PESSOA QUE NÃO PARECE TER A IDADE QUE TEM?</h2>
+
+    <div class="ranking">
+        <p>🥇 <strong>Tony</strong> — 4 votos</p>
+        <p>🥈 <strong>Rony</strong> — 2 votos</p>
+        <p>🥈 <strong>JSF</strong> — 2 votos</p>
+        <p>🥉 <strong>Niki</strong> — 1 voto</p>
+    </div>
+
+    <button onclick="nextSlide()">CONTINUAR →</button>
+
+</section>
+
+<!-- PERSONALIDADES · VEREDICTO -->
+<section class="slide" id="personalidade-final">
+
+    <p class="eyebrow">RESULTADO FINAL · 2026</p>
+
+    <h2>O VEREDICTO ESTÁ DADO.</h2>
+
+    <p class="subtitle">
+        Com três primeiros lugares em três perguntas...
+    </p>
+
+    <h1>TONY 👑</h1>
+
+    <p class="subtitle">
+        A tríplice coroa vai para a Feteira de Cima ✌️🥹
+    </p>
+
+    <button onclick="nextSlide()">CONTINUAR →</button>
+
+</section><!-- CRÉDITOS FINAIS -->
+<!-- MENSAGEM FINAL -->
+<section class="slide" id="mensagem-final">
+
+    <audio id="creditos-music" preload="auto">
+        <source src="../músicas/favourite.mp4" type="audio/mp4">
+    </audio>
+
+    <div class="mensagem-final-container">
+
+        <p>
+            E no fim, se foste ativo ou se apenas estás aqui,
+            foste importante para o servidor.
+            <br><br>
+            Obrigado por tudo. Até 2027! ❤️
+            <br><br>
+            De Pedro Fut.
+        </p>
+
+    </div>
+
+</section><!-- CRÉDITOS FINAIS -->
+<section class="slide" id="creditos">
+
+    <div class="creditos-container">
+
+        <h2>DISCORD WRAPPED 2026</h2>
+
+        <h2>MEMBROS</h2>
+
+        <p>
+                    yuti_goat<br>
+nikilindo_8<br>
+gomezx013<br>
+larexx_.mgg_86965<br>
+yumizitaaaa<br>
+tugafut7<br>
+tugapt7<br>
+benfica_aep<br>
+MICKEY MOUSE<br>
+jason472767777<br>
+filipzinnpt6<br>
+lunapuff6182_36974<br>
+afonsoamgdinis_22650<br>
+afogoat_t5z<br>
+diogo24_edits_91157<br>
+gomeszgg._45795<br>
+afonsosec<br>
+rrif0196_47336<br>
+zillavoltei<br>
+jsf_the_lion_36313<br>
+pedrex_45885<br>
+filipzinnpt_08114<br>
+tiago091756<br>
+diogo_slb13<br>
+Siogo Gex Duloso<br>
+vynl.ae<br>
+marcelinhodograu0749_72716<br>
+Santiago Martins<br>
+caeta_rebel1<br>
+zilla08417<br>
+theoedits_<br>
+daviedits4k<br>
+xicao0637<br>
+laminedrxky_81618<br>
+SANTI 4837<br>
+Heisenberg<br>
+benfica_aep.oficial_28877<br>
+renzo030998<br>
+filipzinn<br>
+Em um texte 100.<br>
+afogoat_t5z_58220<br>
+zillaprime31<br>
+_67_sixseven_<br>
+vitinha_editzz.<br>
+antoniomanuelbarreiro<br>
+Randolinha<br>
+melinho0891<br>
+dado102016<br>
+lorenzo093545<br>
+xnikix_23<br>
+afonso_mfb<br>
+MordEbay<br>
+reijonadabiii._96208<br>
+Mordenay (nig)<br>
+samuraijack_01618<br>
+marcoscp_22633<br>
+reijonadabi0839_14479<br>
+afonsoatl_43131<br>
+leandronogueira0495<br>
+wgbots_25102<br>
+umbenfiquista_76330<br>
+Indiangay 🇮🇳👳<br>
+simaomelo._75555<br>
+antedits2627<br>
+gramaticaportuguesa_16403<br>
+furiopardal<br>
+ln1fallguysyt<br>
+cravo.cc<br>
+veiga0338<br>
+m4xi_goat<br>
+migsimas260914<br>
+james.football_27<br>
+luvv.evez_<br>
+FutBenfica<br>
+steve_topet_17643<br>
+tuntunsaur__<br>
+ronyzzk.<br>
+josevaladares0273_53631<br>
+Cancela<br>
+serginho0070560<br>
+stylish_fawn_02997<br>
+omelhordomps<br>
+jaimenobre_<br>
+d4rklnh0.<br>
+soffi0842<br>
+UH UH AH AH<br>
+mordenay38<br>
+futbenfica._09299<br>
+slbnani6_63036<br>
+tneditss_05817<br>
+joseversaocorithians_85512<br>
+sparkling_piglet_63983<br>
+el_pepe67155<br>
+tiagolcw_56849<br>
+nohabslb<br>
+dinorick25.1906<br>
+leorusso0687<br>
+lg_electonics<br>
+pavlidiseditz<br>
+sousaxzl_.<br>
+diogo24_edits1904_99651<br>
+guieditz._61668<br>
+zilla_476_09933<br>
+tonevugs<br>
+eusoueu_17007<br>
+José q<br>
+tonybugs._sla<br>
+juanzitoo_<br>
+cpcomboiosdeportugal_53528<br>
+richardrios_83766<br>
+pedroreizola<br>
+danituff_<br>
+Jonadab<br>
+Rei dos Ciganos<br>
+luis007810<br>
+martim0170_98217<br>
+afonsoscp_00055<br>
+tiago014122<br>
+martinha_9912415<br>
+cumboio<br>
+russianronaldo.<br>
+artem_1927_12016<br>
+trex_84174<br>
+sigmanerd0621<br>
+rogerio08242<br>
+maxverstappen0755<br>
+theclassichunter0375<br>
+chicoxm.<br>
+Fut Sporting<br>
+predoscp<br>
+Diogo24_edits (alt)<br>
+mininodipraia_71534<br>
+cuarlos_editz<br>
+miguelgoat1238<br>
+srecr.<br>
+diogo250752<br>
+guieditz<br>
+Pessoa + who is this do server<br>
+neymar3i_50477<br>
+juliaf.12<br>
+superduolingo0415<br>
+nyon_ghost<br>
+jason_foden<br>
+sonicprime12221<br>
+joao_bonsdias99<br>
+mcpebblekaiser<br>
+lewa_90654<br>
+knowsteamb<br>
+sabrirockwell<br>
+senhorbatateiroalt<br>
+mclourenco_68968<br>
+theclassichunter375<br>
+classicsonic0745<br>
+goatx7z_40324<br>
+mclourenco<br>
+cutetails_12<br>
+tailsthelifflefox<br>
+José Valadares 2.0<br>
+Epstein é meu ídolo<br>
+xr7_x<br>
+salvador_slb_29848<br>
+josevaladares1.<br>
+Mohammed<br>
+astro_bombadasso_17735<br>
+fireinthehole0603<br>
+sonic798111222<br>
+Boboco<br>
+lourenco0094<br>
+dingaling1243<br>
+amily_51963<br>
+chillguy00782<br>
+Núñez Cristã 🐐<br>
+mat_02_<br>
+Tiago<br>
+Cristiano<br>
+satrun0712<br>
+Chocolate_dark<br>
+Dragonite<br>
+Henriqufifa<br>
+Afx_editz<br>
+Countryball_venezuela 🇻🇪<br>
+Pestinha😂🤣🤣<br>
+rafa_2012__<br>
+TugaGoat_editz<br>
+afonso0633_85537<br>
+DiogoTugaPT<br>
+BOLOYO<br>
+diogo_pt5<br>
+shinob0989<br>
+nugget_iniciante<br>
+Cicci g 🇨🇻🇵🇹🇦🇴<br>
+Pumpz_Intelligence<br>
+cr7_edits0713<br>
+Vini Viana Ed1ts<br>
+Nunes Cristã 🐐<br>
+SamuFpolis<br>
+kyo_067<br>
+otario1230696<br>
+astxz<br>
+Sonic<br>
+bloxvfruityv3<br>
+sofia_pt1<br>
+SFfortnite<br>
+camp38es._90042<br>
+Martim da BANGELA<br>
+ronyzzk<br>
+bot1_dinorick25_58419<br>
+Rony_ftbl<br>
+N7NESS<br>
+dinorick25<br>
+Tiguy Glazer😍🔥👑<br>
+camp38es.<br>
+ekam🇮🇳<br>
+josevaladares.<br>
+Subuxa<br>
+nicolasleandro0969<br>
+xkisukix<br>
+Rodolfo. Exe<br>
+bucinho2<br>
+sportinguista0208<br>
+bykkboxz<br>
+kwami2460<br>
+Predo<br>
+jsfg.o.a.t_77879<br>
+pedrofut_<br>
+guilherme04796<br>
+joninho2023<br>
+gatyxofc<br>
+oguizin_<br>
+Mangas da Temu<br>
+goncalobarreiro<br>
+teutonicqfv45<br>
+ac_00s<br>
+lucasbrother_21543<br>
+tiagogames0332<br>
+.matheus.23<br>
+neymarjr004<br>
+martim3089<br>
+salva_015<br>
+fireeditz0<br>
+Vitinha da Temu<br>
+br741_44039<br>
+rodriytv40<br>
+youtubemix9860<br>
+senhorbatateiro<br>
+dinismiguel712<br>
+gustavin6412<br>
+Ryann editz<br>
+spr1nt01<br>
+asdxxx_10<br>
+Gibbs_edits<br>
+tonybugs_ofc1<br>
+junindomorro8923<br>
+_pedroamaro<br>
+tno.serov<br>
+        </p>
+
+        <h2>DINORICK25 · 2026</h2>
+
+    </div>
+
+</section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
